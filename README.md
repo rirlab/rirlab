@@ -22,7 +22,7 @@ We build AI systems that sell, support, and generate leads for your business —
 | **AI Sales Agent** | Talks to visitors, recommends products, closes sales 24/7 |
 | **AI Support Agent** | Answers customer questions instantly, in 40+ languages |
 | **AI Lead Agent** | Captures, qualifies, and sends leads to your CRM automatically |
-| **AI Content Agent** | Creates SEO titles, descriptions, and tags for 【entity-Shopify¦canonical_name=Shopify】 / WooCommerce |
+| **AI Content Agent** | Creates SEO titles, descriptions, and tags for S&#104;opify / WooCommerce |
 
 ## Other Services
 
@@ -31,7 +31,7 @@ We build AI systems that sell, support, and generate leads for your business —
 
 - WooCommerce bug fixing & speed optimization
 - n8n + OpenAI workflow automation
-- 【entity-Shopify¦canonical_name=Shopify】 / WooCommerce SEO automation
+- S&#104;opify / WooCommerce SEO automation
 
 ## Tech Stack
 
